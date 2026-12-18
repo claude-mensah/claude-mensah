@@ -1,16 +1,40 @@
-## Hi there 👋
+# Claude Mensah
 
-<!--
-**cmensah/cmensah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Strasbourg, France** · Also known as **Elonm** on GitHub
 
-Here are some ideas to get you started:
+I build practical software at the intersection of **Python**, **digital signal processing (DSP)**, and **artificial intelligence (AI)** — with a strong interest in privacy, local-first tools, and software that stays useful offline.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [GhostLock](https://github.com/cmensah/GhostLock)
+
+GhostLock is an open-source Android privacy tool built around optical stealth, decoy screens, and an encrypted local vault. It is designed to help protect what is on your screen and on your device without relying on a cloud service.
+
+- Official project page: [mensahclaude.com/projets/ghostlock](https://mensahclaude.com/projets/ghostlock)
+- Source code: [github.com/cmensah/GhostLock](https://github.com/cmensah/GhostLock)
+
+## What I work on
+
+- **Python** — automation, tooling, data processing, and experiments
+- **DSP** — digital signal processing, audio, and measurement-oriented software
+- **AI** — applied artificial intelligence and intelligent interfaces
+- **Privacy-first software** — local-first, offline-capable, and open-source projects
+
+## Links
+
+- Website: [mensahclaude.com](https://mensahclaude.com)
+- English website: [mensahclaude.com/en](https://mensahclaude.com/en)
+- GhostLock project page: [mensahclaude.com/projets/ghostlock](https://mensahclaude.com/projets/ghostlock)
+- GitHub: [github.com/cmensah](https://github.com/cmensah)
+
+---
+
+## En français
+
+Je suis **Claude Mensah**, basé à **Strasbourg**. Je développe des logiciels pratiques à la croisée de **Python**, du **traitement numérique du signal (DSP)** et de l'**intelligence artificielle (IA)**, avec un intérêt marqué pour la vie privée, les outils local-first et les logiciels utilisables hors ligne.
+
+Mon projet mis en avant est **[GhostLock](https://github.com/cmensah/GhostLock)**, un outil Android open source de protection de la vie privée fondé sur la discrétion optique, des écrans leurres et un coffre-fort local chiffré.
+
+- Site web : [mensahclaude.com](https://mensahclaude.com)
+- Version anglaise : [mensahclaude.com/en](https://mensahclaude.com/en)
+- Page du projet GhostLock : [mensahclaude.com/projets/ghostlock](https://mensahclaude.com/projets/ghostlock)
